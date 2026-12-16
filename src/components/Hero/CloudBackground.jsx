@@ -7,7 +7,6 @@ export default function CloudBackground() {
       <div className={styles.sky} />
 
       {/* Cloud layers — back to front, slowest to fastest */}
-      <div className={`${styles.cloudLayer} ${styles.cloud4}`} />
       <div className={`${styles.cloudLayer} ${styles.cloud3}`} />
       <div className={`${styles.cloudLayer} ${styles.cloud2}`} />
       <div className={`${styles.cloudLayer} ${styles.cloud1}`} />

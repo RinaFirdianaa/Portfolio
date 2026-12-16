@@ -29,11 +29,6 @@
   to   { transform: translate3d(-50%, 0, 0); }
 }
 
-.cloud4 {
-  background-image: url('/images/Cloud4.PNG');
-  animation: cloudScroll 50s linear infinite;
-}
-
 .cloud3 {
   background-image: url('/images/Cloud3.PNG');
   animation: cloudScroll 40s linear infinite;
@@ -52,7 +47,6 @@
 :global(html.dark) .cloud1 { background-image: url('/images/Cloud1-dark.PNG'); mix-blend-mode: normal; }
 :global(html.dark) .cloud2 { background-image: url('/images/Cloud2-dark.PNG'); mix-blend-mode: normal; }
 :global(html.dark) .cloud3 { background-image: url('/images/Cloud3-dark.PNG'); mix-blend-mode: normal; }
-:global(html.dark) .cloud4 { background-image: url('/images/Cloud4-dark.PNG'); mix-blend-mode: normal; }
 
 @media (max-width: 768px) {
   .cloudLayer {
@@ -72,10 +66,6 @@
     animation-duration: 52s;
     mix-blend-mode: normal;
     opacity: 0.72;
-  }
-
-  .cloud4 {
-    display: none;
   }
 }
 
